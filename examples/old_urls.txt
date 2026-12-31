@@ -1,0 +1,5 @@
+https://old.example/about.html
+https://old.example/blog/2021/technical-seo-guide
+https://old.example/contact
+https://old.example/products/blue-running-shoes.php
+https://old.example/careers

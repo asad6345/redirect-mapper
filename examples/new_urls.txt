@@ -1,0 +1,5 @@
+https://new.example/about/
+https://new.example/contact
+https://new.example/blog/technical-seo-guide/
+https://new.example/shop/running-shoes-blue/
+https://new.example/shop/leather-boots/
